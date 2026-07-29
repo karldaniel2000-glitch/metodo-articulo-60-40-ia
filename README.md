@@ -6,6 +6,8 @@
 [![Estado: Activo](https://img.shields.io/badge/Status-Active-success.svg)]()
 [![Versión: 1.0](https://img.shields.io/badge/Version-1.0-orange.svg)]()
 
+> **⭐️ ¿Te es útil este proyecto?** ¡Apóyanos dándonos una estrella (Star) aquí en GitHub! Mientras mejor sea el recibimiento de la comunidad, más herramientas, *skills* y automatizaciones avanzadas iremos liberando de forma gratuita.
+
 El **Método Artículo 60-40 IA™** es un framework integral y un ecosistema de *skills* de Inteligencia Artificial diseñado para investigadores, académicos y tesistas. Su propósito es estandarizar, acelerar y elevar el rigor en la creación de artículos científicos publicables en revistas de alto impacto (Scopus, Web of Science, DOAJ).
 
 ## 🧠 La Filosofía 60-40
@@ -64,6 +66,15 @@ El Método se divide en fases estrictas para garantizar el éxito del envío (*s
 3.  Abre un nuevo chat con tu asistente y escribe:
     > **"Ponte en modo artículo"**
 4.  El Orquestador tomará el control y te guiará paso a paso exigiendo tus inputs (el 60%) para avanzar por las fases.
+
+---
+
+## 🤝 Contribuye y Ayúdanos a Crecer
+
+Este proyecto está vivo y en constante evolución. Si la comunidad lo apoya, seguiremos liberando actualizaciones masivas.
+* **⭐️ Danos una estrella:** Es la mejor forma de motivarnos a seguir desarrollando el método.
+* **🐛 Reporta problemas (Issues):** ¿Alguna skill falló o un prompt no funciona en tu IA? [Abre un issue](https://github.com/karldaniel2000-glitch/metodo-articulo-60-40-ia/issues).
+* **💡 Sugiere funcionalidades:** ¿Quieres que agreguemos una plantilla específica o una integración nueva? ¡Déjanos tus ideas en la pestaña de Issues!
 
 ---
 *Hecho por y para la academia. Eleva tu investigación, no la automatices a ciegas.*

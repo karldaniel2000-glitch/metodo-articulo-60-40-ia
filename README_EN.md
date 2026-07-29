@@ -6,6 +6,8 @@
 [![Status: Active](https://img.shields.io/badge/Status-Active-success.svg)]()
 [![Version: 1.0](https://img.shields.io/badge/Version-1.0-orange.svg)]()
 
+> **⭐️ Find this project useful?** Please support us by leaving a Star on GitHub! The greater the community reception, the more advanced tools, *skills*, and automations we will release for free.
+
 The **60-40 AI Article Method™** is a comprehensive framework and an ecosystem of Artificial Intelligence *skills* designed for researchers, academics, and PhD students. Its purpose is to standardize, accelerate, and elevate the rigor in creating scientific papers ready for publication in high-impact journals (Scopus, Web of Science, DOAJ).
 
 ## 🧠 The 60-40 Philosophy
@@ -64,6 +66,15 @@ The Method is divided into strict phases to guarantee submission success:
 3.  Open a new chat with your assistant and type:
     > **"Enable article mode"** (or "Ponte en modo artículo")
 4.  The Orchestrator will take control and guide you step-by-step, demanding your inputs (the 60%) to advance through the phases.
+
+---
+
+## 🤝 Contribute and Help Us Grow
+
+This project is alive and constantly evolving. If the community supports it, we will continue to release massive updates.
+* **⭐️ Star this repo:** It is the best way to motivate us to keep developing the method.
+* **🐛 Report bugs (Issues):** Did a skill fail or a prompt not work on your AI? [Open an issue](https://github.com/karldaniel2000-glitch/metodo-articulo-60-40-ia/issues).
+* **💡 Suggest features:** Do you want us to add a specific template or a new integration? Leave us your ideas in the Issues tab!
 
 ---
 *Made by and for the academia. Elevate your research, don't just automate it blindly.*
