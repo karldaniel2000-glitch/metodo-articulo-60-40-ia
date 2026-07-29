@@ -67,3 +67,8 @@ El Método se divide en fases estrictas para garantizar el éxito del envío (*s
 
 ---
 *Hecho por y para la academia. Eleva tu investigación, no la automatices a ciegas.*
+
+<!-- 
+SEO Search Tags / Keywords:
+inteligencia artificial para investigación, redacción de artículos científicos, de tesis a paper, metodología científica, revisión sistemática IA, prompts para académicos, claude 3.5 sonnet, gemini 1.5 pro, chatgpt para investigadores, AI agents, agentic workflows, IMRaD, normas APA 7, Vancouver, publicación en Scopus, Web of Science, DOAJ, blind peer review simulador, herramientas IA para doctorado, phd tools.
+-->

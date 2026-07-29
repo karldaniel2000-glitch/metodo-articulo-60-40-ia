@@ -67,3 +67,8 @@ The Method is divided into strict phases to guarantee submission success:
 
 ---
 *Made by and for the academia. Elevate your research, don't just automate it blindly.*
+
+<!-- 
+SEO Search Tags / Keywords:
+artificial intelligence for research, scientific paper writing, thesis to paper, scientific methodology, systematic review AI, prompts for academics, claude 3.5 sonnet, gemini 1.5 pro, chatgpt for researchers, AI agents, agentic workflows, IMRaD, APA 7 format, Vancouver style, Scopus publication, Web of Science, DOAJ, blind peer review simulator, PhD AI tools, academic writing tools.
+-->
