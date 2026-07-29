@@ -1,5 +1,7 @@
 # Método Artículo 60-40 IA™ 🎓
 
+*[Read in English](README_EN.md)*
+
 [![Licencia: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Estado: Activo](https://img.shields.io/badge/Status-Active-success.svg)]()
 [![Versión: 1.0](https://img.shields.io/badge/Version-1.0-orange.svg)]()
