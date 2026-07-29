@@ -10,7 +10,18 @@
 
 El **Método Artículo 60-40 IA™** es un framework integral y un ecosistema de *skills* de Inteligencia Artificial diseñado para investigadores, académicos y tesistas. Su propósito es estandarizar, acelerar y elevar el rigor en la creación de artículos científicos publicables en revistas de alto impacto (Scopus, Web of Science, DOAJ).
 
-## 🧠 La Filosofía 60-40
+## 📋 Índice de Contenidos
+- [La Filosofía 60-40](#-la-filosofía-60-40-equilibrio-humano-ia)
+- [¿Qué resuelve este método?](#-qué-resuelve-este-método-para-investigadores)
+- [El Flujo de Trabajo](#-flujo-de-trabajo-cómo-escribir-y-publicar-un-artículo-científico-con-ia)
+- [Estructura del Repositorio](#-estructura-del-repositorio)
+- [Instalación y Uso](#%EF%B8%8F-instalación-y-uso-rápido)
+- [Preguntas Frecuentes (FAQ)](#-preguntas-frecuentes-faq-seo)
+- [Contribuye](#-contribuye-y-ayúdanos-a-crecer)
+
+---
+
+## 🧠 La Filosofía 60-40: Equilibrio Humano-IA
 
 La redacción académica tradicional es lenta; la redacción 100% automatizada con IA es detectada, carece de rigor y es rechazada por los comités. Este método propone el equilibrio perfecto:
 
@@ -19,28 +30,28 @@ La redacción académica tradicional es lenta; la redacción 100% automatizada c
 
 ---
 
-## 🚀 ¿Qué resuelve este método?
+## 🚀 ¿Qué resuelve este método para investigadores?
 
-Este repositorio te proporciona las reglas, plantillas y **agentes de IA instalables** para dominar el ciclo de vida completo de una publicación, a través de dos puertas de entrada:
+Este repositorio te proporciona las reglas, plantillas y **agentes de IA instalables** para dominar el ciclo de vida completo de una publicación científica, a través de dos puertas de entrada:
 
 1.  **Desde Cero:** Para investigadores que inician una Revisión Sistemática, un Estudio de Caso o tienen resultados crudos de laboratorio.
-2.  **Desde una Tesis (Flujo ARCHON):** Para tesistas que desean "exprimir" su investigación finalizada y extraer líneas de investigación sólidas para publicar, sin auto-plagio.
+2.  **De Tesis a Artículo (Flujo ARCHON):** Para tesistas que desean convertir su tesis en un artículo científico sin caer en auto-plagio, extrayendo líneas de investigación sólidas para publicar.
 
 ---
 
-## 🗺️ El Flujo de Trabajo (Las 5 Fases)
+## 🗺️ Flujo de Trabajo: Cómo Escribir y Publicar un Artículo Científico con IA
 
-El Método se divide en fases estrictas para garantizar el éxito del envío (*submission*):
+El Método se divide en fases estrictas para garantizar el éxito de la publicación académica:
 
 *   **Fase 1: Rutas de Inicio & Journal Hacking:**
     *   Definición del paper (Desde cero vs. Desde Tesis).
     *   Ingeniería inversa de la revista objetivo (*Target Journal*): extracción de límites, patrones de publicación y *Author Guidelines*.
-*   **Fase 2: Redacción Táctica:**
+*   **Fase 2: Redacción Táctica IMRaD:**
     *   No se escribe de principio a fin. Se escriben primero los **Métodos y Resultados** (anclados en evidencia), y luego la **Introducción y Discusión**. La estructura de la revista rige sobre todo lo demás.
-*   **Fase 3: Edición y Estilo (Agentes Especializados):**
+*   **Fase 3: Edición Académica y Estilo (Agentes Especializados):**
     *   Intervención del *Arquitecto Estructural* y el *Purista APA* para eliminar la "voz de IA" y corregir jerarquías de títulos.
-*   **Fase 4: Auditoría Pre-Submisión (Prueba de Fuego):**
-    *   Simulacro de **Blind Peer Review**. Un agente evalúa el borrador sin piedad para detectar debilidades metodológicas antes de enviarlo.
+*   **Fase 4: Auditoría Pre-Submisión (Blind Peer Review Simulada):**
+    *   Simulacro de revisión por pares. Un agente de IA evalúa el borrador sin piedad para detectar debilidades metodológicas antes de enviarlo.
 *   **Fase 5: Submission & Post-Submission:**
     *   Generación estratégica de la *Cover Letter*, gestión de formularios CRediT y respuestas tabuladas a los revisores reales.
 
@@ -62,10 +73,26 @@ El Método se divide en fases estrictas para garantizar el éxito del envío (*s
 ## 🛠️ Instalación y Uso Rápido
 
 1.  Descarga o clona este repositorio.
-2.  Copia la carpeta `skills/` en el directorio de configuración de tu asistente de IA (por ejemplo, `~/.gemini/skills/` o la carpeta de promts de tu IDE).
+2.  Copia la carpeta `skills/` en el directorio de configuración de tu asistente de IA (por ejemplo, `~/.gemini/skills/` o la carpeta de prompts de tu IDE).
 3.  Abre un nuevo chat con tu asistente y escribe:
     > **"Ponte en modo artículo"**
 4.  El Orquestador tomará el control y te guiará paso a paso exigiendo tus inputs (el 60%) para avanzar por las fases.
+
+---
+
+## 💡 Preguntas Frecuentes (FAQ SEO)
+
+**¿Cómo convertir mi tesis de maestría o doctorado en un artículo científico?**
+Gracias a nuestro flujo integrado (basado en ARCHON), el método lee tu tesis, extrae la "columna vertebral" de evidencia y genera dos ángulos de investigación diferentes listos para ser publicados como artículos independientes, recomendándote además revistas verificadas.
+
+**¿Cómo usar Claude 3.5 Sonnet o Gemini 1.5 Pro para redactar papers sin plagio?**
+El secreto es aplicar la filosofía 60-40. La IA no debe inventar contenido; debe estructurar y dar formato APA/Vancouver a tus propios hallazgos (tu 60%). Nuestro sistema previene la "alucinación" anclando cada párrafo a datos reales.
+
+**¿Cómo evitar que Turnitin o GPTZero detecten inteligencia artificial en mi investigación?**
+Nuestros agentes de estilo y el `humanizador-ia-agente` están entrenados para erradicar palabras cliché (ej. *adentrarse*, *crucial*, *tapiz*) y estructurar las oraciones con cadencia humana, reduciendo drásticamente los falsos positivos en detectores de IA.
+
+**¿Sirve para revistas indexadas en Scopus, Web of Science o DOAJ?**
+¡Absolutamente! La Fase 1 (Journal Hacking) asegura que tu manuscrito cumpla estrictamente con las *Author Guidelines* y el enfoque de la revista destino antes de redactar una sola palabra.
 
 ---
 

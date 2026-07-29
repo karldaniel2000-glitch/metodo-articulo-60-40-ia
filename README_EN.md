@@ -10,7 +10,18 @@
 
 The **60-40 AI Article Method™** is a comprehensive framework and an ecosystem of Artificial Intelligence *skills* designed for researchers, academics, and PhD students. Its purpose is to standardize, accelerate, and elevate the rigor in creating scientific papers ready for publication in high-impact journals (Scopus, Web of Science, DOAJ).
 
-## 🧠 The 60-40 Philosophy
+## 📋 Table of Contents
+- [The 60-40 Philosophy](#-the-60-40-philosophy-human-ai-balance)
+- [What does this method solve?](#-what-does-this-method-solve-for-researchers)
+- [The Workflow](#-workflow-how-to-write-and-publish-a-scientific-paper-with-ai)
+- [Repository Structure](#-repository-structure)
+- [Installation and Usage](#%EF%B8%8F-installation-and-quick-start)
+- [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq-seo)
+- [Contribute](#-contribute-and-help-us-grow)
+
+---
+
+## 🧠 The 60-40 Philosophy: Human-AI Balance
 
 Traditional academic writing is slow; 100% automated AI writing is easily detected, lacks rigor, and gets rejected by peer-review committees. This method proposes the perfect balance:
 
@@ -19,28 +30,28 @@ Traditional academic writing is slow; 100% automated AI writing is easily detect
 
 ---
 
-## 🚀 What does this method solve?
+## 🚀 What does this method solve for researchers?
 
 This repository provides you with the rules, templates, and **installable AI agents** to master the entire lifecycle of a publication, through two main entry points:
 
 1.  **From Scratch:** For researchers starting a Systematic Review, a Case Study, or dealing with raw laboratory results.
-2.  **From a Thesis (ARCHON Flow):** For students who want to "squeeze" their finalized thesis and extract solid research papers for publication, avoiding self-plagiarism.
+2.  **From Thesis to Article (ARCHON Flow):** For students who want to "squeeze" their finalized thesis and extract solid research papers for publication, avoiding self-plagiarism.
 
 ---
 
-## 🗺️ The Workflow (The 5 Phases)
+## 🗺️ Workflow: How to Write and Publish a Scientific Paper with AI
 
 The Method is divided into strict phases to guarantee submission success:
 
 *   **Phase 1: Entry Paths & Journal Hacking:**
     *   Paper definition (From scratch vs. From Thesis).
     *   Target Journal reverse engineering: extracting word limits, publication patterns, and Author Guidelines.
-*   **Phase 2: Tactical Drafting:**
+*   **Phase 2: Tactical IMRaD Drafting:**
     *   Do not write from start to finish. Write **Methods and Results** first (anchored in evidence), followed by **Introduction and Discussion**. The journal's structure rules over everything else.
-*   **Phase 3: Editing & Style (Specialized Agents):**
+*   **Phase 3: Academic Editing & Style (Specialized Agents):**
     *   Intervention of the *Structural Architect* and the *APA Purist* to eliminate the "AI voice" and correct heading hierarchies.
-*   **Phase 4: Pre-Submission Audit (The Trial by Fire):**
-    *   **Blind Peer Review** simulation. An agent ruthlessly evaluates the draft to detect methodological weaknesses before submission.
+*   **Phase 4: Pre-Submission Audit (Simulated Blind Peer Review):**
+    *   **Blind Peer Review** simulation. An AI agent ruthlessly evaluates the draft to detect methodological weaknesses before submission.
 *   **Phase 5: Submission & Post-Submission:**
     *   Strategic generation of the *Cover Letter*, handling CRediT authorship forms, and tabulated responses to real reviewers.
 
@@ -66,6 +77,22 @@ The Method is divided into strict phases to guarantee submission success:
 3.  Open a new chat with your assistant and type:
     > **"Enable article mode"** (or "Ponte en modo artículo")
 4.  The Orchestrator will take control and guide you step-by-step, demanding your inputs (the 60%) to advance through the phases.
+
+---
+
+## 💡 Frequently Asked Questions (FAQ SEO)
+
+**How do I convert my Master's or PhD thesis into a scientific article?**
+Thanks to our integrated flow (based on ARCHON), the method reads your thesis, extracts the evidence "spine", and generates two different research angles ready to be published as independent papers, along with verified journal recommendations.
+
+**How to use Claude 3.5 Sonnet or Gemini 1.5 Pro to write papers without plagiarism?**
+The secret is applying the 60-40 philosophy. AI should not invent content; it must structure and apply APA/Vancouver formats to your own findings (your 60%). Our system prevents "hallucinations" by anchoring each paragraph to real data.
+
+**How to prevent Turnitin or GPTZero from detecting AI in my research?**
+Our styling agents and the `humanizador-ia-agente` are trained to eradicate cliché words (e.g., *delve*, *crucial*, *tapestry*) and structure sentences with a human cadence, drastically reducing false positives in AI detectors.
+
+**Does it work for journals indexed in Scopus, Web of Science, or DOAJ?**
+Absolutely! Phase 1 (Journal Hacking) ensures your manuscript strictly complies with the *Author Guidelines* and the scope of the target journal before drafting a single word.
 
 ---
 
